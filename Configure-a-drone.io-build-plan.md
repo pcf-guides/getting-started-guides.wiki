@@ -1,8 +1,8 @@
-All spring.io getting started guides are configured for continuous integration builds at drone.io.
+All Cosmos getting started guides are configured for continuous integration builds at drone.io.
 
 > *Note:* drone.io does not support changing the repository URL. This means that you should only create a build plan for finalized repository name, i.e. not draft!
 
-1. Login to http://drone.io with the **spring-operator** GitHub account. All build plans for spring.io Getting Started Guides are configured with this account.
+1. Login to http://drone.io with the **spring-operator** GitHub account. All build plans for Cosmos Getting Started Guides are configured with this account.
 2. Select the _New Project_ button at the top right of the Dashboard.
 3. Select GitHub as the repository.
 4. Select the repository for the new getting started guide.
@@ -17,7 +17,7 @@ All spring.io getting started guides are configured for continuous integration b
 
 8. Add additional members as Admins: 
     * royclarkson (Roy Clarkson)
-    * gregturn (Greg Turnquist)
+    * cwalls (Craig Walls)
 
 9. Finally, under _Build & Test_ select to _Build Now_, and verify everything is working.
 

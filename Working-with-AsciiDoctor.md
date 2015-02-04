@@ -1,16 +1,16 @@
-Spring's Getting Started Guides are written with [Asciidoctor](http://asciidoctor.org/). This includes a common set of "macros". These macros are simply bits of asciidoc that get included like any other source code.
+Cosmos' Getting Started Guides are written with [Asciidoctor](http://asciidoctor.org/). This includes a common set of "macros". These macros are simply bits of asciidoc that get included like any other source code.
 
 # Getting started with AsciiDoctor
 For starters, you need to install Asciidoctor, the Ruby version of AsciiDoc.
 
     gem install asciidoctor
 
-> **Note:** asciidoctor and asciidoc are very similar in functionality. But since the spring.io website actually uses the [Java-wrapper around asciidoctor](https://github.com/asciidoctor/asciidoctor-java-integration), it's important to use the same version to test out your guide.
+> **Note:** asciidoctor and asciidoc are very similar in functionality. But since the Cosmos website actually uses the [Java-wrapper around asciidoctor](https://github.com/asciidoctor/asciidoctor-java-integration), it's important to use the same version to test out your guide.
 
 # Edit README.adoc
 Make all your edits to the guide. To pull in macros, simply use AsciiDoc's `include` macro, like this:
 
-    include::https://raw.github.com/spring-guides/getting-started-macros/master/prereq_editor_jdk_buildtools.adoc[]
+    include::https://raw.github.com/pcf-guides/getting-started-macros/master/prereq_editor_jdk_buildtools.adoc[]
 
 That effectively pulls in the AsciiDoc text contained in that file.
 
@@ -31,14 +31,14 @@ ifndef::java_version[:java_version: 1.6]
 
 ```
 :java_version: 1.7
-include::https://raw.github.com/spring-guides/getting-started-macros/master/prereq_editor_jdk_buildtools.adoc[]
+include::https://raw.github.com/pcf-guides/getting-started-macros/master/prereq_editor_jdk_buildtools.adoc[]
 ```
 
 You can see how the attribute is set before calling the macro, and then inside the macro, it is invoked by writing `{java_version}`.
 
 # View the page locally
 You can render the page locally and check it out inside a web browser, though this won't be identical to
-the way it renders in either GitHub or on the Spring website.
+the way it renders in either GitHub or on the Cosmos website.
 
     asciidoctor -S safe -a allow-uri-read,skip-front-matter README.adoc
 
@@ -46,7 +46,7 @@ the way it renders in either GitHub or on the Spring website.
 
 Open the generated README.html with your browser.
 
-Don't forget: to see these changes on spring.io's website, you must also `git push` these latest changes to origin.
+Don't forget: to see these changes on Cosmos website, you must also `git push` these latest changes to origin.
 
 > **Note:** github doesn't process **include** directives, hence you won't see the final format when looking at the guide there.
 
@@ -54,4 +54,4 @@ If you use Google's Chrome browser, you can install the [Asciidoctor plugin](htt
 
 # Keeping your guide up-to-date with macro changes
 
-Nothing! Yep, since the macros are fetched remotely, on demand, there is no need to update your guide whenever a macro is updated. Same can be said for code edits. Guides are rendered on the fly (with some caching features enabled) inside the sagan web app, so there's nothing to manage.
+Nothing! Yep, since the macros are fetched remotely, on demand, there is no need to update your guide whenever a macro is updated. Same can be said for code edits. Guides are rendered on the fly (with some caching features enabled) inside the Cosmos web app, so there's nothing to manage.

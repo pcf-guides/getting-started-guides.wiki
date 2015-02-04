@@ -1,6 +1,6 @@
 ### Asking for a new guide
 
-If you are interested in a new guide, then [open an issue with details](https://github.com/spring-guides/getting-started-guides/issues).
+If you are interested in a new guide, then [open an issue with details](https://github.com/pcf-guides/getting-started-guides/issues).
 
 > **NOTE:** If you have spotted an issue with an existing guide, please go to that repository and open an issue. This repo is only for working on new guides.
 
@@ -9,8 +9,6 @@ If you are interested in a new guide, then [open an issue with details](https://
 Getting Started Guides (GSGs) are:
 
 - **task-focused**, ideally on tasks that developers would naturally Google when they're faced with implementing something they've never done before.
-
-- **NOT Spring project-specific**. GSGs always *incorporate* one or more Spring projects, but they are all about using Spring to *solve a real-world problem*.
 
 - the **hello world** of a given particular development task.
 

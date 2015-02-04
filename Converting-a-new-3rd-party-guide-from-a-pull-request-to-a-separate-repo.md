@@ -22,6 +22,6 @@ In this example, user **maciejwalkowiak** submitted from his **draft-gs-producin
 
 > **NOTE:** Don't worry about putting the commits on a separate branch for your local repo. Instead, just pull them into your master branch.
 
-* When you're done, create a new repo at https://github.com/spring-guides based on existing procedures. Then push the author's guide along with any extra commits you added up to github.
+* When you're done, create a new repo at https://github.com/pcf-guides based on existing procedures. Then push the author's guide along with any extra commits you added up to github.
 
 * Finally, close the initial pull request by including a link to the new repo and any related github issues. This will provide a nice trail for the original author to follow. Include a comment for the original author to continue all work by forking the new repo.
