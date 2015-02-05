@@ -26,3 +26,20 @@ URL:
 
 Add _committers_, _administrators_, and _viewers_ teams to the repository collaborators. 
 
+## Quick start
+
+Generally, a getting started guide has three main artifacts:
+
+ * A README.adoc file containing the guide's manuscript.
+ * An initial/ directory containing the initial state of the project before working through the steps in the guide. Often, this is just a basic Maven/Gradle project structure with a minimal build specification.
+ * A complete/ directory containing the project in its completed state. This should reflect the state of the project after the reader has performed the steps in the guide.
+
+[This project](https://github.com/pcf-guides/getting-started-guides) contains a sample guide along with the initial/ and complete/ projects. To get started, you can clone this project and change the remote repository URL:
+
+```sh
+$ git clone https://github.com/pcf-guides/getting-started-guides.git draft-gs-<name of guide>
+$ cd draft-gs-<name of guide>
+$ git remote set-url origin https://github.com/pcf-guides/draft-gs-<name of guide>
+```
+
+Then change the content of the guide and code as appropriate for the guide you're authoring.
