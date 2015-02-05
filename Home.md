@@ -12,7 +12,7 @@ Getting Started Guides (GSGs) are:
 
 - the **hello world** of a given particular development task.
 
-- about **copying and pasting your way to working code**. Users of any skill level, background, etc should be able to walk through GSGs in a context-free fashion, needing no prerequisites other than a JDK and a build system.
+- about **copying and pasting your way to working code**. Users of any skill level, background, etc should be able to walk through GSGs in a context-free fashion, needing no prerequisites other than a JDK, a build system, and a Pivotal CF environment with the requisite services.
 
 - designed to **capture users' attention and interest**, making them want to know more. GSGs connect to reference documentation, tutorials, and project pages, where users can drill into more detailed documentation.
 
