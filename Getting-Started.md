@@ -1,12 +1,8 @@
-Create a new private repository at https://github.com/pcf-guides. Each GSG lives in its own repository at GitHub under the [pcf-guides](https://github.com/pcf-guides) organization. This step requires help from an owner on the pcf-guides organization. Name the repo draft-gs-&lt;name of guide&gt;. Ultimately, the “draft” part of the title will be dropped when the new guide is ready to be published. The Cosmos web site is designed to look for all gs-* repositories and publish those to the guides section. By initially naming the repository with a _draft_ prefix, Cosmos will ignore the repository.
+Create a new private repository at https://github.com/pcf-guides. Each GSG lives in its own repository at GitHub under the [pcf-guides](https://github.com/pcf-guides) organization. This step requires help from an owner on the pcf-guides organization. Name the repo draft-gs-&lt;name of guide&gt;. 
 
-Draft:
+The "draft" part of the title prevents the guide from being published to the Cosmos web site. The Cosmos web site is designed to look for all gs-* repositories and publish those to the guides section. By initially naming the repository with a "draft-" prefix, Cosmos will ignore the repository.
 
-    draft-gs-service-registry
-
-Published:
-
-    gs-service-registry
+When you're ready for the guide to be published, you'll rename the repository, dropping the "draft-" prefix.
 
 ## Configure description
 
