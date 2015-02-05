@@ -27,6 +27,6 @@ If you wish to contribute to an existing guide, fork the project and submit your
 
 ### Tasks
 
-- [[Create a Repository|Create a Repository]]
+- [[Getting Started|Getting Started]]
 - [[Working with AsciiDoctor|Working with AsciiDoctor]]
 - [[Configure a drone.io build plan|Configure a drone.io build plan]]

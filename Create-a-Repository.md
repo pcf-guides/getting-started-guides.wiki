@@ -1,4 +1,4 @@
-Create a new private repository at https://github.com/pcf-guides. Each GSG lives in its own repository at GitHub under the [pcf-guides](https://github.com/pcf-guides) organization. This step requires help from an owner on the pcf-guides organization. Name the repo draft-gs-<name of guide>. Ultimately, the “draft” part of the title will be dropped when the new guide is ready to be published. The Cosmos web site is designed to look for all gs-* repositories and publish those to the guides section. By initially naming the repository with a _draft_ prefix, Cosmos will ignore the repository.
+Create a new private repository at https://github.com/pcf-guides. Each GSG lives in its own repository at GitHub under the [pcf-guides](https://github.com/pcf-guides) organization. This step requires help from an owner on the pcf-guides organization. Name the repo draft-gs-_name of guide_. Ultimately, the “draft” part of the title will be dropped when the new guide is ready to be published. The Cosmos web site is designed to look for all gs-* repositories and publish those to the guides section. By initially naming the repository with a _draft_ prefix, Cosmos will ignore the repository.
 
 Draft:
 
@@ -26,7 +26,7 @@ URL:
 
 Add _committers_, _administrators_, and _viewers_ teams to the repository collaborators. 
 
-## Quick start
+## Adding content
 
 Generally, a getting started guide has three main artifacts:
 
@@ -34,12 +34,13 @@ Generally, a getting started guide has three main artifacts:
  * An initial/ directory containing the initial state of the project before working through the steps in the guide. Often, this is just a basic Maven/Gradle project structure with a minimal build specification.
  * A complete/ directory containing the project in its completed state. This should reflect the state of the project after the reader has performed the steps in the guide.
 
-[This project](https://github.com/pcf-guides/getting-started-guides) contains a sample guide along with the initial/ and complete/ projects. To get started, you can clone this project and change the remote repository URL:
+[This project](https://github.com/pcf-guides/getting-started-guides) contains a sample guide along with the initial/ and complete/ projects. To get started, you can clone this project, change the remote repository URL, and push it to the new repository:
 
 ```sh
 $ git clone https://github.com/pcf-guides/getting-started-guides.git draft-gs-<name of guide>
 $ cd draft-gs-<name of guide>
 $ git remote set-url origin https://github.com/pcf-guides/draft-gs-<name of guide>
+$ git push origin master
 ```
 
-Then change the content of the guide and code as appropriate for the guide you're authoring.
+Now you have a guide repository with the essential elements of a getting started guide. Edit/replace those with content the communicates the subject of the guide you're authoring.
