@@ -16,19 +16,19 @@ Getting Started Guides (GSGs) are:
 
 - designed to **capture users' attention and interest**, making them want to know more. GSGs connect to reference documentation, tutorials, and project pages, where users can drill into more detailed documentation.
 
-- **optimized for competition**. GSGs should hold up well in inter-office technology bake-offs, e.g. web framework X vs. Spring @MVC, Big Data productivity stack Y vs Spring XD, etc.
+- **optimized for competition**. GSGs should hold up well in inter-office technology bake-offs, e.g. service discovery provider X vs. Cloud Foundry service discovery, configuration server Y vs Cloud Foundry configuration server, etc.
 
 - a **complement** to tutorials, reference apps, and project-specific sample apps.
 
 - keep it short, **short**, and **SHORT**. Don't write a book; write it as simple as possible.
 
 ### Contributing to existing guides
-If you wish to submit pull requests to an existing guide, be sure to sign [Spring's Contributor License Agreement](https://support.springsource.com/spring_committer_signup).
+If you wish to contribute to an existing guide, fork the project and submit your changes as a pull request.
 
 ### Creating a new, 3rd party guide
 If you wish to author an entirely new, 3rd party guide, you can do so. 
 
-1. Use this repository as your basis for a new guide. Be sure to the follow the guidelines listed above as well as signing Spring's Contributor License Agreement.
+1. Use this repository as your basis for a new guide. Be sure to the follow the guidelines listed above.
 2. Create a fork of this repository and then start a new branch. Write the code and make your edits.
 3. Submit a pull request to this repository.
 4. At that point, the Spring team can evaluate your submission. If they decide to accept it, your commits will be merged into a separate repository and the pull request you submitted will be closed.
@@ -40,4 +40,3 @@ If you wish to author an entirely new, 3rd party guide, you can do so.
 - [[Create a Repository|Create a Repository]]
 - [[Working with AsciiDoctor|Working with AsciiDoctor]]
 - [[Configure a drone.io build plan|Configure a drone.io build plan]]
-- Submit a pull request to [issue-aggregator](https://github.com/gregturn/issue-aggregator) so we can track new issues at http://issue-aggregator.guides.spring.io.

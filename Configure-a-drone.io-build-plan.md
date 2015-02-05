@@ -9,7 +9,7 @@ All Cosmos getting started guides are configured for continuous integration buil
 5. Select the language, typically Java.
 6. Enter the following for Build Script:
 
-        ./test/run.sh
+        ./ci.sh
 
 7. Enter the following email address for Notifications, and select _Always notify on Failure_
 
@@ -18,6 +18,7 @@ All Cosmos getting started guides are configured for continuous integration buil
 8. Add additional members as Admins: 
     * royclarkson (Roy Clarkson)
     * cwalls (Craig Walls)
+    * trevormarshall (Trevor Marshall)
 
 9. Finally, under _Build & Test_ select to _Build Now_, and verify everything is working.
 

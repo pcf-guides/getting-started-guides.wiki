@@ -1,12 +1,12 @@
-Create a new private repository at https://github.com/pcf-guides. Each GSG lives in its own repository at GitHub under the [pcf-guides](https://github.com/pcf-guides) organization. This step requires help from an owner on the spring-guides organization. Name the repo draft-gs-<name of guide>. Ultimately, the “draft” part of the title will be dropped when the new guide is ready to be published. The Cosmos web site is designed to look for all gs-* repositories and publish those to the guides section. By initially naming the repository with a _draft_ prefix, Cosmos will ignore the repository.
+Create a new private repository at https://github.com/pcf-guides. Each GSG lives in its own repository at GitHub under the [pcf-guides](https://github.com/pcf-guides) organization. This step requires help from an owner on the pcf-guides organization. Name the repo draft-gs-<name of guide>. Ultimately, the “draft” part of the title will be dropped when the new guide is ready to be published. The Cosmos web site is designed to look for all gs-* repositories and publish those to the guides section. By initially naming the repository with a _draft_ prefix, Cosmos will ignore the repository.
 
 Draft:
 
-    draft-gs-rest-service
+    draft-gs-service-registry
 
 Published:
 
-    gs-rest-service
+    gs-service-registry
 
 ## Configure description
 
@@ -18,7 +18,7 @@ Description format:
 
 URL:
 
-    http://cosmos-dev.cfapps.io/guides/gs/rest-service/
+    http://cosmos-dev.cfapps.io/guides/gs/service-registry/
 
 > **Note:** do not use HTTPS URL
 
@@ -26,8 +26,3 @@ URL:
 
 Add _committers_, _administrators_, and _viewers_ teams to the repository collaborators. 
 
-## Add HipChat service hook
-
-Configure the HipChat service hook with the following settings. This service hook will publish all repository activity to the Cosmos Content HipChat room.
-
-Additionally, check the _Notify_ and _Active_ checkboxes to ensure activity is published correctly.
