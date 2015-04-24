@@ -34,7 +34,7 @@ Generally, a getting started guide has three main artifacts:
 ```sh
 $ git clone https://github.com/pcf-guides/getting-started-guides.git draft-gs-<name of guide>
 $ cd draft-gs-<name of guide>
-$ git remote set-url origin https://github.com/pcf-guides/draft-gs-<name of guide>
+$ git remote set-url origin https://github.com/<your github id>/draft-gs-<name of guide>
 $ git push origin master
 ```
 
