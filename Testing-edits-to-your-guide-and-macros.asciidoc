@@ -21,7 +21,7 @@ In essence, you will run the cosmos app locally, but with the following tweak:
 ----
 ====
 
-With that edit, now when you run sagan and visit http://localhost:8080/guides/gs/<guide>, it will fetch from http://github.com/<githubusername>/gs-<guide>. This makes it very easy to test things locally. 
+With that edit, now when you run cosmos and visit http://localhost:8080/guides/gs/<guide>, it will fetch from http://github.com/<githubusername>/gs-<guide>. This makes it very easy to test things locally. 
 
 IMPORTANT: Don't forget. If you use a standard macro, you will have traveled back to *pcf-guides*. To test your own variation, replace the path to the macro with a path to your clone hosted on github.
 
