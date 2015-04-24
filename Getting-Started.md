@@ -16,8 +16,6 @@ URL:
 
     http://cosmos-dev.cfapps.io/guides/gs/service-registry/
 
-> **Note:** do not use HTTPS URL
-
 ## Add collaborators
 
 Add _committers_, _administrators_, and _viewers_ teams to the repository collaborators. 
