@@ -6,7 +6,7 @@ We've got you covered! On this page, you can see how to test things locally befo
 . If you are working on macro edits, create a fork in your own github space from https://github.com/pcf-guides/getting-started-macros.
 . Assuming your new guide is in your own space, you are ready to test things out.
 
-In essence, you will run the sagan app locally, but with the following tweak:
+In essence, you will run the cosmos app locally, but with the following tweak:
 
 .cosmos-site/src/main/resources/application.yml
 ====
