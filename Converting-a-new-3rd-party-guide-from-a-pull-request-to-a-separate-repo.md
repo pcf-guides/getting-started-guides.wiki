@@ -1,4 +1,4 @@
-Members of the community may submit new guides. The recommendation is that they work a branch on fork of this repository, and submit a pull request. From there, it's very easy to create a new repository, pull in their commits, and make final edits for publication.
+Members of the community may submit new guides. The recommendation is that they work a branch on a fork of this repository, and submit a pull request. From there, it's very easy to create a new repository, pull in their commits, and make final edits for publication.
 
 * When a pull request is submitted to this repository, **DO NOT MERGE IT**. The only pull requests merged to this repo are tweaks to the templated version of a guide.
 
