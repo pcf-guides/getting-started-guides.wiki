@@ -2,7 +2,7 @@ So you've written a guide and/or worked on some macros to support it? The trick 
 
 We've got you covered! On this page, you can see how to test things locally before you commit.
 
-. Clone the sagan web app from https://github.com/pivotal-cf/cosmos.
+. Clone the cosmos web app from https://github.com/pivotal-cf/cosmos.
 . If you are working on macro edits, create a fork in your own github space from https://github.com/pcf-guides/getting-started-macros.
 . Assuming your new guide is in your own space, you are ready to test things out.
 
