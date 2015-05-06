@@ -32,8 +32,9 @@ Patterns are ways of solving problems learned in the problem space of microservi
 
 These are collections of diagrams and other aggregate content used to describe a collection of problems, patterns, and other solutions in the context of microservices.
 
-### Contributing to existing guides
-If you wish to contribute to an existing guide, fork the project and submit your changes as a pull request.
+### Contributing to existing content
+
+If you wish to contribute to an existing item, fork this project and submit your changes as a pull request. Remember: only guides actually have code. For patterns and references, you should discuss your idea with the Spring/PCF team.
 
 ### Tasks
 
