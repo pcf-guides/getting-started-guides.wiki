@@ -1,8 +1,8 @@
-### Asking for a new guide
+### Asking for a new document
 
-If you are interested in a new guide, then [open an issue with details](https://github.com/pcf-guides/getting-started-guides/issues).
+If you are interested in a new document (guide/pattern/reference), then [open an issue with details](https://github.com/pcf-guides/getting-started-guides/issues).
 
-> **NOTE:** If you have spotted an issue with an existing guide, please go to that repository and open an issue. This repo is only for working on new guides.
+> **NOTE:** If you have spotted an issue with an existing document, please go to that repository and open an issue. This repo is only for working on new documents.
 
 ### Authoring Content
 
