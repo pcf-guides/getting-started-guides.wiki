@@ -1,6 +1,6 @@
-Create a new private repository at https://github.com/pcf-guides. Each GSG lives in its own repository at GitHub under the [pcf-guides](https://github.com/pcf-guides) organization. This step requires help from an owner on the pcf-guides organization. Name the repo draft-gs-&lt;name of guide&gt;. 
+Create a new private repository at https://github.com/pcf-guides. Each document lives in its own repository at GitHub under the [pcf-guides](https://github.com/pcf-guides) organization. This step requires help from an owner on the pcf-guides organization. Name the repo draft-gs-&lt;name of guide&gt;. 
 
-The "draft" part of the title prevents the guide from being published to the Cosmos web site. The Cosmos web site is designed to look for all gs-* repositories and publish those to the guides section. By initially naming the repository with a "draft-" prefix, Cosmos will ignore the repository.
+The "draft" part of the title prevents the guide from being published to the Cosmos web site. The Cosmos web site is designed to look for all gs-* repositories and publish those to the guides section. All pat-* repos are published under /patterns, and all ref-* repositories are published under /references. By initially naming the repository with a "draft-" prefix, Cosmos will ignore the repository.
 
 When you're ready for the guide to be published, you'll rename the repository, dropping the "draft-" prefix.
 
@@ -40,3 +40,4 @@ $ git push origin master
 
 Now you have a guide repository with the essential elements of a getting started guide. Edit/replace those with content the communicates the subject of the guide you're authoring.
 
+For patterns, and references, use the same practices, but drop the need for any code (initial or complete).
