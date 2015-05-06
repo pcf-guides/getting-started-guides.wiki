@@ -4,7 +4,9 @@ If you are interested in a new guide, then [open an issue with details](https://
 
 > **NOTE:** If you have spotted an issue with an existing guide, please go to that repository and open an issue. This repo is only for working on new guides.
 
-### Authoring Getting Started Guides
+### Authoring Content
+
+#### Getting Started Guides
 
 Getting Started Guides (GSGs) are:
 
@@ -21,6 +23,14 @@ Getting Started Guides (GSGs) are:
 - a **complement** to tutorials, reference apps, and project-specific sample apps.
 
 - keep it short, **short**, and **SHORT**. Don't write a book; write it as simple as possible.
+
+#### Patterns
+
+Patterns are ways of solving problems learned in the problem space of microservices. A given pattern doesn't have code. Instead, it documents the issue at hand and how the pattern mitigates or solves it.
+
+#### References
+
+These are collections of diagrams and other aggregate content used to describe a collection of problems, patterns, and other solutions in the context of microservices.
 
 ### Contributing to existing guides
 If you wish to contribute to an existing guide, fork the project and submit your changes as a pull request.
